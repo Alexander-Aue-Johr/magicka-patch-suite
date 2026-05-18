@@ -1,0 +1,1 @@
+# magicka-patch-suite
